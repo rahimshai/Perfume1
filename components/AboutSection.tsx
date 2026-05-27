@@ -61,6 +61,11 @@ const AboutSection = () => {
       description: 'Blending traditional perfumery with modern techniques for unique experiences.',
       icon: '🔬',
     },
+    {
+      title: 'deco',
+      description: 'Blending traditional perfumery with modern techniques for unique experiences.',
+      icon: '🔬',
+    },
   ];
 
   const stats = [
